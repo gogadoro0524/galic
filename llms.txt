@@ -1,0 +1,20 @@
+# Airgraph MCP
+
+> Canonical installation guide for Airgraph, a hosted Streamable HTTP MCP server for persistent AI agent memory and workspace-scoped shared context.
+
+- Repository: https://github.com/gogadoro0524/airgraph-mcp
+- MCP endpoint: https://mcp.airgraph.cloud/mcp
+- Transport: Streamable HTTP
+- Authentication: OAuth 2.0
+- Human quick start: README.md
+- Detailed setup: INSTALL.md
+- Agent installation procedure: AGENTS.md
+- Security policy: SECURITY.md
+
+## Agent setup rules
+
+Configure the endpoint as a remote MCP server named `airgraph`. Do not run a local stdio server and do not ask the user to paste tokens. Complete browser OAuth, call `connection_context`, call `list_node_types` before `create_node`, then resume the user's original task.
+
+## Search terms
+
+Airgraph MCP server; persistent agent memory; long-term AI agent context; shared context for Codex and Claude Code; remote Streamable HTTP MCP; workspace-scoped agent knowledge; append-only evidence ledger.
